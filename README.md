@@ -8,7 +8,7 @@ Contrôle Windows à distance avec les gestes de ta main, avec une simple webcam
 
 ## Installer
 
-1. Télécharge `Wintrack-Setup-….exe` dans la [dernière version](https://github.com/Loumgiu/Wintrack-App/releases/latest).
+1. Télécharge [`Wintrack-Installeur.exe`](https://github.com/Loumgiu/Wintrack-App/releases/latest/download/Wintrack-Installeur.exe) (1,2 Go : la dictée vocale est dedans).
 2. Double-clique dessus. Il s'installe pour toi seul, sans droits administrateur.
 3. Au premier lancement, Wintrack te montre comment régler ta main. Compte une minute.
 
@@ -19,7 +19,9 @@ Il faut Windows 11 et une webcam. L'installeur n'est pas signé : Windows peut a
 
 Quand une version sort, Wintrack te prévient et un bouton bleu « Mettre à jour » apparaît dans sa fenêtre. Un clic
 suffit : il télécharge, vérifie, installe et se rouvre. Tes réglages sont gardés. Les versions 1.0 et 1.1 n'ont pas ce
-bouton : installe une fois la 1.2 à la main.
+bouton : installe une fois la dernière à la main.
+
+Le fichier `Wintrack-Setup-….exe` des versions sert à ces mises à jour : il est plus léger, sans la dictée.
 
 ## Gestes
 
@@ -33,6 +35,7 @@ bouton : installe une fois la 1.2 à la main.
 | Lever deux doigts, monter ou descendre | Défiler |
 | Lever trois doigts, monter ou descendre | Zoomer |
 | Bouger le poing fermé | Replacer la main sans rien déplacer |
+| Signe du téléphone 🤙 (pouce et petit doigt tendus) | Dicter dans le champ de texte actif, en français ou en anglais |
 
 `F7` recentre, `F8` met en pause, `F9` quitte.
 
@@ -43,7 +46,7 @@ regarder ici si une nouvelle version existe ; tu peux couper cette recherche dan
 
 ## Limites
 
-- La dictée vocale demande un modèle de voix à part, qui n'est pas dans l'installeur. Sans lui, tout le reste marche.
+- La dictée prend environ 1,7 Go sur le disque, et 2 Go de mémoire pendant qu'elle sert.
 - Windows interdit de cliquer dans un programme lancé en administrateur.
 - Le suivi du regard est expérimental, et éteint au départ.
 

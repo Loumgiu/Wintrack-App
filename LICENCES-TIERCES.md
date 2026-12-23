@@ -35,3 +35,7 @@ L'installeur de Wintrack contient les composants ci-dessous, non modifiés, chac
 - **PortAudio** (avec sounddevice) : MIT, https://www.portaudio.com
 - **PyInstaller**, lanceur de l'exécutable : GPL v2 avec exception, https://pyinstaller.org
 - **gaze-estimation-adas-0002**, Intel Corporation : Apache-2.0, https://github.com/openvinotoolkit/open_model_zoo
+- **Nemotron 3.5 ASR Streaming 0.6B**, NVIDIA (dictée) : OpenMDW-1.1, https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b
+- **Whisper Turbo**, OpenAI (dictée) : MIT, https://github.com/openai/whisper
+
+Les deux modèles de voix sont convertis par [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx). Le texte de leurs licences est installé avec eux.
