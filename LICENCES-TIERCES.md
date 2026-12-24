@@ -1,6 +1,6 @@
 # Composants d'autres auteurs
 
-L'installeur de Wintrack contient les composants ci-dessous, non modifiés, chacun sous sa propre licence.
+L'installeur et l'application Android de Wintrack contiennent les composants ci-dessous, non modifiés, chacun sous sa propre licence.
 
 | Composant | Version | Licence |
 |---|---|---|
@@ -33,6 +33,7 @@ L'installeur de Wintrack contient les composants ci-dessous, non modifiés, chac
 - **FFmpeg** (avec OpenCV) : LGPL v2.1, https://ffmpeg.org/download.html
 - **ONNX Runtime** (avec sherpa-onnx) : MIT, https://github.com/microsoft/onnxruntime
 - **PortAudio** (avec sounddevice) : MIT, https://www.portaudio.com
+- **ZXing core 3.5.3** (QR codes, dans l'application Android) : Apache-2.0, https://github.com/zxing/zxing
 - **PyInstaller**, lanceur de l'exécutable : GPL v2 avec exception, https://pyinstaller.org
 - **gaze-estimation-adas-0002**, Intel Corporation : Apache-2.0, https://github.com/openvinotoolkit/open_model_zoo
 - **Nemotron 3.5 ASR Streaming 0.6B**, NVIDIA (dictée) : OpenMDW-1.1, https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b
