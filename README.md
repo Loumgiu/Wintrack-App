@@ -20,7 +20,15 @@ sur ton PC, sans compte à créer.
   <img src="images/gestes.png" width="100%" alt="Six gestes : main ouverte pour viser, pouce et index pour cliquer, pouce et majeur pour le clic droit, deux doigts pour défiler, trois doigts pour zoomer, signe du téléphone pour dicter">
 </p>
 
-## Les nouveautés de la version 1.9
+## Les nouveautés
+
+**Version 1.10**
+
+- **🎙️ La dictée écrit en direct.** Tes mots apparaissent dans le champ pendant que tu parles. Chaque phrase est ensuite
+  relue et corrigée sur place, sans toucher à ce que tu as écrit toi-même.
+- **🎧 Le bon micro, tout de suite.** Il t'écoute dès le début, et un casque branché en cours de route est reconnu.
+
+**Version 1.9**
 
 - **📷 Des photos automatiques.** La porte s'ouvre, ou un chat passe sur ton bureau quand tu n'es plus là depuis 30 minutes :
   Wintrack prend une photo et la range dans une bibliothèque, par jour.
@@ -94,7 +102,7 @@ n'ont pas ce bouton : installe la nouvelle par-dessus.
 | Lever trois doigts, monter ou descendre | Zoomer |
 | Pincer des deux mains, les écarter ou les rapprocher | Zoomer |
 | Bouger le poing fermé | Replacer la main sans rien déplacer |
-| Signe du téléphone 🤙 (pouce et petit doigt tendus) | Dicter dans le champ de texte actif |
+| Signe du téléphone 🤙 (pouce et petit doigt tendus) | Dicter dans le champ de texte actif, en direct |
 
 `F7` recentre, `F8` met en pause, `F9` quitte.
 
